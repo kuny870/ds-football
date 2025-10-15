@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ko" xml:lang="ko" xmlns="http://www.w3.org/1999/xhtml" xmlns:th="http://www.thymeleaf.org"
+      xmlns:sec="http://www.w3.org/1999/xhtml">
+<head>
+	<th:block th:insert="~{/fragments/head :: head}"></th:block>
+</head>
+<body>
+<div class="error_area">
+	<lottie-player src="/ClientUI/images/contents/warning.json" loop autoplay mode="normal" preserveAspectRatio="xMidYMax meet" class="lottie_player"></lottie-player>
+	<h2>페이지를 찾을 수 없습니다.</h2>
+	<p>
+		페이지 주소가 올바르지 않거나, <br>
+		변경 혹은 삭제로 인해 사용할 수 없습니다.
+	</p>
+	<div class="btn_area">
+		<button type="button" class="btn btn_lg fill_cool_grey40" onclick="location.href='/'">홈으로</button>
+		<button type="button" class="btn btn_lg fill_primary" onclick="history.back()">이전으로</button>
+	</div>
+</div>
+</body>
+</html>

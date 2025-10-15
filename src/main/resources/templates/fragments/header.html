@@ -1,0 +1,25 @@
+<header id="header">
+    <ul>
+        <li class="ico_order" th:classappend="${mc eq 'orderManagement' ? 'active' : ''}">
+            <a href="/pages/order/list">
+                <span>주문관리</span>
+            </a>
+        </li>
+        <li class="ico_alarm" th:classappend="${mc eq 'alarm' ? 'active' : ''}">
+            <a href="javascript:;" onclick="showAlert('alert','안내','준비중입니다.')">
+                <span>알림</span>
+                <span class="cnt">0</span>
+            </a>
+        </li>
+        <li class="ico_user" th:classappend="${mc eq 'myInfo' ? 'active' : ''}">
+            <a href="/pages/myInfo">
+                <span>내정보</span>
+            </a>
+        </li>
+        <li class="ico_guide" th:classappend="${mc eq 'guide' ? 'active' : ''}">
+            <a href="/pages/guide">
+                <span>이용안내</span>
+            </a>
+        </li>
+    </ul>
+</header>

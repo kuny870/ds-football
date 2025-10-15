@@ -1,0 +1,42 @@
+server:
+  port: 8081
+
+spring:
+  thymeleaf:
+    cache: false
+  servlet:
+    multipart:
+      max-file-size: 100MB
+      max-request-size: 100MB
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://keonhee.synology.me:3307/ds-football?useSSL=false&allowPublicKeyRetrieval=true&autoReconnect=true
+    username: kuny87
+    password: dsfootball123!
+    hikari:
+      maximum-pool-size: 4
+  jpa:
+    properties:
+      hibernate:
+        format_sql: true
+        highlight_sql: true
+        show_sql: true
+  devtools:
+    restart:
+      enabled: false
+    livereload:
+      enabled: false
+
+logging:
+  level:
+    org:
+      springframework:
+        context: debug
+
+Globals:
+  fileStorePath:
+  fileStoreUriPath:
+  domain:
+    full: http://localhost:8080
+    home:
+      full: http://keonhee.synology.me:5001

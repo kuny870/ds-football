@@ -1,0 +1,28 @@
+spring:
+  profiles:
+    active: local
+  application:
+    name: ds-football
+  thymeleaf:
+    enabled: true
+    encoding: UTF-8
+    suffix: .html
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate:
+        default_batch_fetch_size: 100
+
+server:
+  servlet:
+    encoding:
+      charset: UTF-8
+      enabled: true
+      force: true
+  error:
+    include-exception: false
+    include-stacktrace: never
+    whitelabel:
+      enabled: false
